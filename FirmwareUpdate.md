@@ -1,5 +1,5 @@
 # HOWTO update the MagicShifter 3000 Firmware
-It's easy to update update the firmware of your MagicShifter 3000 to the latest version. If you want to build the firmware yourself have a look at our instructions in our [MS3000 github repsitory](https://github.com/magicshifter/MS3000).
+It's easy to update the firmware of your MagicShifter 3000 to the latest version. If you want to build the firmware yourself have a look at our instructions in our [MS3000 github reppsitory](https://github.com/magicshifter/MS3000).
 
 ## Step 1 - Download esptool
 
