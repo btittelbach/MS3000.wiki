@@ -18,11 +18,11 @@ Open a shell and go to the 'MS3000' directory where you put the esptool and the 
 
 on most systems the following command should work:
 
-    esptool -vv -cd ck -cb 115200 -cp /dev/ttyUSB0 -cf MS3000_Firmware_V0.1.bin
+    esptool -vv -cd ck -cb 115200 -cp /dev/ttyUSB0 -cf MS3000_Firmware_v0.9.0.bin
 
 The command takes about 7 minutes to execute so please be patient.
 
-If your user does not have the necessary rights to acces the serial port you will get an error saying that the port could not be opened. In this case you can prefix the whole command with the 'sudo' command to execute the command with more privileges. As an alternative you can find out how to give your user the needed rights on your operating system.
+If your user does not have the necessary rights to access the serial port you will get an error saying that the port could not be opened. In this case you can prefix the whole command with the 'sudo' command to execute the command with more privileges. As an alternative you can find out how to give your user the needed rights on your operating system.
 
 ### Windows
 Open a command prompt in the directory you created in Step 1. You can open the command line window by holding down the Shift key and right-clicking the folder you created in Step 1. The context menu should contain an entry, ‘Open command window here.‘
@@ -33,7 +33,7 @@ To update the firmware you have to know the device name of the USB serial port t
 
 For example if the MS3000 is connected to COM0 the following command should work:
 
-    esptool.exe -vv -cd ck -cb 115200 -cp COM0 -cf MS3000_Firmware_V0.1.bin
+    esptool.exe -vv -cd ck -cb 115200 -cp COM0 -cf MS3000_Firmware_v0.9.0.bin
 
 The command takes about 7 minutes to execute so please be patient.
         
