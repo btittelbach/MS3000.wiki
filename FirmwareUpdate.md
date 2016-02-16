@@ -14,11 +14,11 @@ The last step differs a bit depending on which operating system you use
 ### Linux & OSX
 Open a shell and go to the 'MS3000' directory where you put the esptool and the firmware. To update the firmware you have to know the device name of the USB serial port the MS3000 is connected to. On most Linux systems the serial port will be called /dev/ttyUSB0 but the name might be different if you allready have other USB to serial devices connected to your PC. Adapt the command below to your system by replacing SERIAL_PORT with the name of the serial port and FIRMWARE_FILE with the name of the firmware you just downloaded. 
 
-    esptool -vv -cd ck -cb 115200 -cp SERIAL_PORT -cf FIRMWARE_FILE
+    ./esptool -vv -cd ck -cb 115200 -cp SERIAL_PORT -cf FIRMWARE_FILE
 
 on most systems the following command should work:
 
-    esptool -vv -cd ck -cb 115200 -cp /dev/ttyUSB0 -cf MS3000_Firmware_v0.9.0.bin
+    ./esptool -vv -cd ck -cb 115200 -cp /dev/ttyUSB0 -cf MS3000_Firmware_v0.9.0.bin
 
 The command takes about 7 minutes to execute so please be patient.
 
