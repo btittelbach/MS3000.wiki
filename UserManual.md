@@ -18,3 +18,5 @@ To enter the menu hold the A and B buttons and then release them at the same tim
 This is the most important mode. In this mode you draw images in the air by shaking the shfter. Scroll through the images with the A and B button.
 ### Light Mode (LED 2, green)
 Use your MagicShifter 3000 to create light and colorful shadows! Cycle through the submodes with A and B. Trigger some action in each submode by pressing the center button
+### Compass Mode (LED 3, yellow)
+### System Values (LED 4, blue)
