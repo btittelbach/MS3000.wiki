@@ -36,4 +36,24 @@ For example if the MS3000 is connected to COM0 the following command should work
     esptool.exe -vv -cd ck -cb 115200 -cp COM0 -cf MS3000_Firmware_v0.9.0.bin
 
 The command takes about 7 minutes to execute so please be patient.
+
+# Troubleshooting
+Some windows users have reported problems with the esptool.exe. 
+
+There is an alternative way to flash it: You can also use the python variant of the esptool: esptool.py
+To flash the MS3000 firmware you'll need:
+
+* Python 2.7: https://www.python.org/downloads/
+* pyserial: https://pypi.python.org/pypi/pyserial
+* esptool.py from https://github.com/themadinventor/esptool
+
+The command line for flashing is:
+
+    C:\Python27\python.exe esptool.py --port COM3 write_flash 0 MS3000_Firmware_v0.9.0.bin
+
+Before starting the command keep the B button pressed till it starts to write the flash (about 10-15 seconds from the time you entered the command line)
+
+Adapt the name of the serial port and the firmware filename to your setup!
+
+
         
