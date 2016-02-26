@@ -38,6 +38,10 @@ For example if the MS3000 is connected to COM0 the following command should work
 The command takes about 7 minutes to execute so please be patient.
 
 # Troubleshooting
+## formating works but uploading fails
+If the upload process does not start it sometimes helps to keep the B button pressed. Before starting the command keep the B button pressed till it starts to write the flash (about 10-15 seconds from the time you entered the command line). This tells the ESP that the bootloader mode should be entered on startup. This is normally done via RST and DTR via serial but this can fail sometimes.
+
+## Problems on Windows
 Some windows users have reported problems with the esptool.exe. 
 
 There is an alternative way to flash it: You can also use the python variant of the esptool: esptool.py
