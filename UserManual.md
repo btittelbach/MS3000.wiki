@@ -55,15 +55,23 @@ So, to access your MagicShifter3000 once connected to the "MS3000" network, simp
 
 (Technical Note: you can also use the advertised name "http://magicshifter.local", which might be easier to remember - but this advertised name doesn't always work on every device that you might use to connect to the "MS3000" network, alas.  Some devices don't make a request for .local addresses, some do.  YMMV.)
 
-### Useful MagicShifter3000 Addresses:
-* [PixelEditor for use in creating new and exciting Mode 1 POV images.](http://192.168.4.1/)
-* [change important (administrative) settings](http://192.168.4.1/admin.html)
-* [status and raw sensor data from the MagicShifter3000, in JSON format](http://192.168.4.1/status)
-* [basic information about your MagicShifter3000](http://192.168.4.1/about)
-* [current activated user settings](http://192.168.4.1/settings)
-* [settings related to the AP mode (wifi host)](http://192.168.4.1/settings/ap)
-* [syslog settings](http://192.168.4.1/settings/syslog)
-* [which WiFi the MagicShifter3000 will try to join on boot] (http://192.168.4.1/wifi/preferred)
-* [List of WiFi networks that the MagicShifter3000 has discovered](http://192.168.4.1/wifi/list)
-* [show the filesystem contents of the MagicShifter3000 (POV images, fonts, etc.)](http://192.168.4.1/list)
-* [get and set the MagicShifter3000 mode remotely](http://192.168.4.1/mode)
+We set up the MagicShifter3000 at the factory so that it creates this "MS3000" network for you to use when you first turn it on.  But you should change, at least, the password of this WiFi network - unless you want to let everyone freely create POV images for Mode 1, of course.  To change the settings, connect to the MS3000 network, and open this URL in your browser: [http://192.168.4.1/admin.html - administrative settings](http://192.168.4.1/admin.html)
+
+From here, you can configure your MagicShifter3000 to have its own unique name, password (Host AP), or to join another network instead, using that network name/password as a client - the choice is yours.  Note that when the MagicShifter3000 is configured to join a network, it will try to do so automatically from that point on - so if you change this setting, don't forget to reload the administrative page from the new network afterwards.
+
+Also, using the System Values Mode, you can toggle the WiFi through various states: no-wifi, wifi-enabled (host), and wifi-enabled (join).  This will also show you the current state of WiFi: N (no wifi), Red-Y (wifi, but not connected), Green-Y (connected).
+
+### Useful MagicShifter3000 (http://magicshifter.local)  Addresses:
+The MagicShifter3000 exposes a fair bit of useful data to the outside world - we encourage you to use this responsibly for your own needs.  With very little work, any developer can put the MagicShifter3000 to work in their installation - the sky is the limit!
+
+* [http://192.168.4.1/list - show the filesystem contents of the MagicShifter3000 (POV images, fonts, etc.)](http://192.168.4.1/list)
+* [http://192.168.4.1/ - PixelEditor for use in creating new and exciting Mode 1 POV images.](http://192.168.4.1/)
+* [http://192.168.4.1/admin.html - change important (administrative) settings](http://192.168.4.1/admin.html)
+* [http://192.168.4.1/status - status and raw sensor data from the MagicShifter3000, in JSON format](http://192.168.4.1/status)
+* [http://192.168.4.1/about - basic information about your MagicShifter3000](http://192.168.4.1/about)
+* [http://192.168.4.1/settings - current activated user settings](http://192.168.4.1/settings)
+* [http://192.168.4.1/settings/ap - settings related to the AP mode (wifi host)](http://192.168.4.1/settings/ap)
+* [http://192.168.4.1/settings/syslog - syslog settings](http://192.168.4.1/settings/syslog)
+* [http://192.168.4.1/wifi/preferred - which WiFi the MagicShifter3000 will try to join on boot] (http://192.168.4.1/wifi/preferred)
+* [http://192.168.4.1/wifi/list - List of WiFi networks that the MagicShifter3000 has discovered](http://192.168.4.1/wifi/list)
+* [http://192.168.4.1/mode - get and set the MagicShifter3000 mode remotely](http://192.168.4.1/mode)
