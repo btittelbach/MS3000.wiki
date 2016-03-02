@@ -35,7 +35,7 @@ When the MagicShifter3000 is in a Mode, buttons A and B perform various function
 ### Magic Mode (LED 1, red)
 This is a very fun mode!  In this mode, you draw images in the air by shaking the MagicShifter3000 back and forth. Scroll through the images with the A and B button.  (Don't forget: you can create your own images for this mode with the MagicShifter3000 Web Interface.)
 ### Light Mode (LED 2, green)
-Use your MagicShifter3000 to create light and colorful shadows! Cycle through the submodes with A and B. Trigger some action in each submode by pressing the center button.  Each sub-mode has a different kind of lighting effect - maybe you'll find a favorite!
+Use your MagicShifter3000 to create light and colorful shadows! Cycle through the submodes with A and B. Trigger some action in each submode by pressing the center button.  Each sub-mode has a different kind of lighting effect - maybe you'll find a favorite!  There are modes for bicycle-riding, searching for your keys, shadow puppet shows, and even night-time map-reading.
 ### Compass Mode (LED 3, yellow)
 The MagicShifter3000 has a very handy compass/magnetometer.  In this mode, you can follow the dots and find your way to the Arctic or maybe somewhere warmer/less-warm!
 ### System Values (LED 4, blue)
@@ -43,5 +43,27 @@ Here you will find a collection of details about your MagicShifter3000 - the sys
 ### Remote LED (LED 5, )
 Your MagicShifter3000 is a programmable light-show - put it in this Mode, and you can set whatever colors you wish using the Remote Web Interface/API for the MagicShifter3000. (todo: link to wiki page for Remote API)
 ### Beat Detector (LED 6, )
-Your MagicShifter3000 also has a handy Accelerometer sensor package onboard - in this Mode, you can scroll through a range of sensitivities and use your MagicShifter3000 to respond to vibrations.  Place it on a speaker at a party, or use it as an motion-sensor/intruder alert in your cubicle .. 
+Your MagicShifter3000 also has a handy Accelerometer sensor package onboard - in this Mode, you can scroll through a range of sensitivities and use your MagicShifter3000 to respond to vibrations.  Place it on a speaker at a party, or use it as a motion-sensor/intruder alert in your cubicle .. 
  
+### MagicShifter3000 Web Interface
+
+When you turn on your MagicShifter3000 for the very first time, it will start its own little WiFi network, named "**MS3000**".  You can connect to this WiFi using any other WiFi-enabled device, such as a computer or phone, and then access the MagicShifter3000's own Web Interface directly.
+
+The "**MS3000**" network will give your device an address in the IP range 192.168.4.x - more than likely, if its just you and your MagicShifter3000, your IP address will be something like "_192.168.4.2_" - and the MagicShifter3000 IP Address will be **192.168.4.1**. 
+
+So, to access your MagicShifter3000 once connected to the "MS3000" network, simply go to the address: 192.168.4.1 in a web browser.
+
+(Technical Note: you can also use the advertised name "http://magicshifter.local", which might be easier to remember - but this advertised name doesn't always work on every device that you might use to connect to the "MS3000" network, alas.  Some devices don't make a request for .local addresses, some do.  YMMV.)
+
+### Useful MagicShifter3000 Addresses:
+* [PixelEditor for use in creating new and exciting Mode 1 POV images.](http://192.168.4.1/)
+* [change important (administrative) settings](http://192.168.4.1/admin.html)
+* [status and raw sensor data from the MagicShifter3000, in JSON format](http://192.168.4.1/status)
+* [basic information about your MagicShifter3000](http://192.168.4.1/about)
+* [current activated user settings](http://192.168.4.1/settings)
+* [settings related to the AP mode (wifi host)](http://192.168.4.1/settings/ap)
+* [syslog settings](http://192.168.4.1/settings/syslog)
+* [which WiFi the MagicShifter3000 will try to join on boot] (http://192.168.4.1/wifi/preferred)
+* [List of WiFi networks that the MagicShifter3000 has discovered](http://192.168.4.1/wifi/list)
+* [show the filesystem contents of the MagicShifter3000 (POV images, fonts, etc.)](http://192.168.4.1/list)
+* [get and set the MagicShifter3000 mode remotely](http://192.168.4.1/mode)
