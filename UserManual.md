@@ -69,12 +69,12 @@ The MagicShifter3000 exposes a fair bit of useful data to the outside world - we
 * [http://192.168.4.1/admin.html - change important (administrative) settings](http://192.168.4.1/admin.html)
 * [http://192.168.4.1/info/status - status and raw sensor data from the MagicShifter3000, in JSON format](http://192.168.4.1/info/status)
 * [http://192.168.4.1/info/about - basic information about your MagicShifter3000](http://192.168.4.1/info/about)
-* [http://192.168.4.1/settings - current activated user settings](http://192.168.4.1/settings)
+* [http://192.168.4.1/settings - links to all current activated user settings](http://192.168.4.1/settings)
 * [http://192.168.4.1/settings/ap - settings related to the AP mode (wifi host)](http://192.168.4.1/settings/ap)
 * [http://192.168.4.1/settings/syslog - syslog settings](http://192.168.4.1/settings/syslog)
 * [http://192.168.4.1/wifi/preferred - which WiFi the MagicShifter3000 will try to join on boot] (http://192.168.4.1/wifi/preferred)
-* [http://192.168.4.1/wifi/list - List of WiFi networks that the MagicShifter3000 has discovered](http://192.168.4.1/wifi/list)
-* [http://192.168.4.1/mode - get and set the MagicShifter3000 mode remotely](http://192.168.4.1/mode)
+* [http://192.168.4.1/listwlans - List of WiFi networks that the MagicShifter3000 has discovered](http://192.168.4.1/listwlans)
+* [http://192.168.4.1/mode?m=1 - get and set the MagicShifter3000 mode remotely e.g. m=1 sets Mode 1](http://192.168.4.1/mode?m=1)
 
 ### Power-saving Settings
 
