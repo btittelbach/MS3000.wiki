@@ -51,7 +51,7 @@ When you turn on your MagicShifter3000 for the very first time, it will start it
 
 The "**MS3000**" network will give your device an address in the IP range 192.168.4.x - more than likely, if its just you and your MagicShifter3000, your IP address will be something like "_192.168.4.2_" - and the MagicShifter3000 IP Address will be **192.168.4.1**. 
 
-So, to access your MagicShifter3000 once connected to the "MS3000" network, simply go to the address: 192.168.4.1 in a web browser.
+So, to access your MagicShifter3000 once connected to the "MS3000" network, simply go to the address: http://192.168.4.1 in a web browser.
 
 (Technical Note: you can also use the advertised name "http://magicshifter.local", which might be easier to remember - but this advertised name doesn't always work on every device that you might use to connect to the "MS3000" network, alas.  Some devices don't make a request for .local addresses, some do.  YMMV.)
 
