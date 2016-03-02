@@ -1,22 +1,47 @@
+![MagicShifter3000 Rendering](https://github.com/magicshifter/MS3000-Assets/blob/master/images/magicshifter_render.png)
+
 ## Buttons
-The available buttons are located on the long side oft the shifter. Their names are:
-* A button
-* Center/Power button
-* B button
-The B button is the one which is closest to the USB connector.
+The buttons are located on the long "right" side of the MagicShifter3000. Their names are:
 
-## Turn the MagicShifter on and off and how to control the brightness
-To turn the shifter on simply press the center button. To change the brightness keep the center button pressed. After about 1 second the brightness menu appears. Adjust the brightness by rotating the shifter around the y axis (the one that passes throug the center button) while you still hold the center button pressed. Release the center button at the desired brightness level. 
+* A button ("Top" button)
+* Center/Power button ("Middle" button)
+* B button ("Bottom" button)
 
-To power the MagicShifter down enter the brighness menu by keeping the center button pressed. Then hold it so that the USB connector points to the floor. the shifter should blink white . When you release the center button the charge status of the battery is displayed and then the shifter powerd down.
+The B button is the one which is closest to the USB connector.  If you hold the MagicShifter3000 so that the USB port is facing the ground, button B would be the "Bottom" button, and button A would be pointing at the sky, thus the "Top" button.
+
+![Technical Top-Down View of the MagicShifter3000, showing button positions Down, Center, Up.](https://github.com/magicshifter/MS3000-Assets/blob/master/images/magicshifter_tech_top.png)
+
+## How To Turn the MagicShifter3000 On and Off
+To turn the MagicShifter3000 on, simply press the center button.  To turn the MagicShifter3000 Off, select the lowest brightness level:
+
+## How To Control the Brightness Level
+
+To change the brightness: press the center button, and keep it pressed.  (This works in any mode.)
+
+After about 1 second of keeping the center button pressed, the brightness menu will appear: the LED's will turn white.  Then, as you move the MagicShifter3000 with the center button still pressed, you can adjust the brightness level by rotating the shifter around the y axis (the one that passes throug the center button).  When you are satisfied with the level selected, release the center button and the MagicShifter3000 will use the desired brightness level. 
+
+To turn the MagicShifter Off: enter the brightness menu by keeping the center button pressed, as described. Then hold the MagicShifter3000 so that the USB connector points to the floor (the "A" button is "Up", thus "on Top"). 
+
+The MagicShifter3000 should blink white and the LED's will first turn off.  When you then release the center button, the charge status of the battery is displayed as a last reminder before the MagicShifter3000 turns itself off.
+
+Summary: center button controls brightness, and setting the brightness to 'Zero' is how you turn off the MagicShifter3000.
 
 ## Menu
-To enter the menu hold the A and B buttons and then release them at the same time. All the LEDs will blink white and the menu appears. Each mode has a position and a LED color to represent it visually. By waving the shifter from side to side you can read the name of the mode. Scroll through the modes with A and B button. Select a mode by pressing the center button.
+To enter the menu hold the A and B buttons at the same time, and then release them. All LEDs will blink white and the menu appears: a solitary, colored LED. Each mode has its own LED position, and an individual LED color to represent the menu item.  (When the menu is activated, by waving the MagicShifter from side to side you can read the name of the mode.)  Scroll through the modes with the A and B buttons.  Select a mode by pressing the center button.
+
+When the MagicShifter3000 is in a Mode, buttons A and B perform various functions, and the Center button can be used by modes for Selection - but holding the Center button down will always activate the Brightness menu, and can be used to turn the MagicShifter3000 off, no matter which Mode is active.
 
 ## Modes
 ### Magic Mode (LED 1, red)
-This is the most important mode. In this mode you draw images in the air by shaking the shfter. Scroll through the images with the A and B button.
+This is a very fun mode!  In this mode, you draw images in the air by shaking the MagicShifter3000 back and forth. Scroll through the images with the A and B button.  (Don't forget: you can create your own images for this mode with the MagicShifter3000 Web Interface.)
 ### Light Mode (LED 2, green)
-Use your MagicShifter 3000 to create light and colorful shadows! Cycle through the submodes with A and B. Trigger some action in each submode by pressing the center button
+Use your MagicShifter3000 to create light and colorful shadows! Cycle through the submodes with A and B. Trigger some action in each submode by pressing the center button.  Each sub-mode has a different kind of lighting effect - maybe you'll find a favorite!
 ### Compass Mode (LED 3, yellow)
+The MagicShifter3000 has a very handy compass/magnetometer.  In this mode, you can follow the dots and find your way to the Arctic or maybe somewhere warmer/less-warm!
 ### System Values (LED 4, blue)
+Here you will find a collection of details about your MagicShifter3000 - the system values.  Scroll through the values with A and B buttons, while shaking the MagicShifter3000 back and forth.  You can find your IP address, public name of the MagicShifter3000, and even set such things as power-on timeouts when your MagicShifter3000 is connected to power, or just running on its own battery.
+### Remote LED (LED 5, )
+Your MagicShifter3000 is a programmable light-show - put it in this Mode, and you can set whatever colors you wish using the Remote Web Interface/API for the MagicShifter3000. (todo: link to wiki page for Remote API)
+### Beat Detector (LED 6, )
+Your MagicShifter3000 also has a handy Accelerometer sensor package onboard - in this Mode, you can scroll through a range of sensitivities and use your MagicShifter3000 to respond to vibrations.  Place it on a speaker at a party, or use it as an motion-sensor/intruder alert in your cubicle .. 
+ 
