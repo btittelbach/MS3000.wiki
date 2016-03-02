@@ -18,7 +18,7 @@ To turn the MagicShifter3000 on, simply press the center button.  To turn the Ma
 
 To change the brightness: press the center button, and keep it pressed.  (This works in any mode.)
 
-After about 1 second of keeping the center button pressed, the brightness menu will appear: the LED's will turn white.  Then, as you move the MagicShifter3000 with the center button still pressed, you can adjust the brightness level by rotating the shifter around the y axis (the one that passes throug the center button).  When you are satisfied with the level selected, release the center button and the MagicShifter3000 will use the desired brightness level. 
+After about 1 second of keeping the center button pressed, the brightness menu will appear: the LED's will turn white.  Then, as you move the MagicShifter3000 with the center button still pressed, you can adjust the brightness level by rotating the MagicShifter3000 around the y axis (the one that passes throug the center button).  When you are satisfied with the level selected, release the center button and the MagicShifter3000 will use the desired brightness level. 
 
 To turn the MagicShifter Off: enter the brightness menu by keeping the center button pressed, as described. Then hold the MagicShifter3000 so that the USB connector points to the floor (the "A" button is "Up", thus "on Top"). 
 
