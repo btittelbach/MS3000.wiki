@@ -41,7 +41,7 @@ The MagicShifter3000 has a very handy compass/magnetometer.  In this mode, you c
 ### System Values (LED 4, blue)
 Here you will find a collection of details about your MagicShifter3000 - the system values.  Scroll through the values with A and B buttons, while shaking the MagicShifter3000 back and forth.  You can find your IP address, public name of the MagicShifter3000, and even set such things as power-on timeouts when your MagicShifter3000 is connected to power, or just running on its own battery.
 ### Remote LED (LED 5, )
-Your MagicShifter3000 is a programmable light-show - put it in this Mode, and you can set whatever colors you wish using the Remote Web Interface/API for the MagicShifter3000. (todo: link to wiki page for Remote API)
+Your MagicShifter3000 is a programmable light-show - put it in this Mode, and you can set whatever colors you wish using the Remote Web Interface/API for the MagicShifter3000. (See the URL's listed below.)
 ### Beat Detector (LED 6, )
 Your MagicShifter3000 also has a handy Accelerometer sensor package onboard - in this Mode, you can scroll through a range of sensitivities and use your MagicShifter3000 to respond to vibrations.  Place it on a speaker at a party, or use it as a motion-sensor/intruder alert in your cubicle .. 
  
@@ -75,3 +75,18 @@ The MagicShifter3000 exposes a fair bit of useful data to the outside world - we
 * [http://192.168.4.1/wifi/preferred - which WiFi the MagicShifter3000 will try to join on boot] (http://192.168.4.1/wifi/preferred)
 * [http://192.168.4.1/wifi/list - List of WiFi networks that the MagicShifter3000 has discovered](http://192.168.4.1/wifi/list)
 * [http://192.168.4.1/mode - get and set the MagicShifter3000 mode remotely](http://192.168.4.1/mode)
+
+### Power-saving Settings
+
+Your MagicShifter3000 has two independent time-on settings for powered (connected to USB) and battery (unconnected) modes.  You can access these settings in the System Values Mode (see above), "Pow-High" and "Pow-Low" pages.  Each different powered-mode can have its own time-on value - In battery operation, you may wish to only set the time-on period to 2 minutes, which means that if a button is not pushed in 2 minutes, the MagicShifter3000 will turn off.  If you have a cabled situation - the MagicShifter3000 is always on and always powered - then set the Pow-High period to "Infi" - Infinite, i.e. the MagicShifter3000 will not turn itself off, ever, for as long as it has power.
+
+Note that you can adjust these settings according to your needs in the System Values Mode.
+
+
+### Sensor-Package Errors on Startup
+
+It can sometimes occur that the MagicShifter3000 Sensor package will not have enough data to calibrate itself on startup - in this circumstance, which is not critical, but nevertheless important, the MagicShifter3000 LED's will blink a long-red Dash sequence, to alert you that the sensors are not calibrated.  Turn the MagicShifter3000 off and on again to reset the sensor package if the long-red Dash sequence occurs.  If this condition persists, contact us for further assistance.
+
+### Contacting the MagicShifter3000 team
+
+The best way to contact us if you have an issue: https://github.com/magicshifter/MS3000/issues 
