@@ -45,7 +45,7 @@ Your MagicShifter3000 is a programmable light-show - put it in this Mode, and yo
 ### Beat Detector (LED 6, )
 Your MagicShifter3000 also has a handy Accelerometer sensor package onboard - in this Mode, you can scroll through a range of sensitivities and use your MagicShifter3000 to respond to vibrations.  Place it on a speaker at a party, or use it as a motion-sensor/intruder alert in your cubicle .. 
  
-### MagicShifter3000 Web Interface
+### MagicShifter3000 WiFi Mode, and Accessing the Web Interface
 
 When you turn on your MagicShifter3000 for the very first time, it will start its own little WiFi network, named "**MS3000**".  You can connect to this WiFi using any other WiFi-enabled device, such as a computer or phone, and then access the MagicShifter3000's own Web Interface directly.
 
