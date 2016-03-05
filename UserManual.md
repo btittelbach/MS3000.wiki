@@ -90,3 +90,7 @@ It can sometimes occur that the MagicShifter3000 Sensor package will not have en
 ### Contacting the MagicShifter3000 team
 
 The best way to contact us if you have an issue: https://github.com/magicshifter/MS3000/issues 
+
+### Custom Firmware for the MagicShifter3000
+
+We have made possible and encourage the development of new firmwares for the MagicShifter3000.  If you're interested in the Firmware, start here:  (MS3000 Firmware Master project)[https://github.com/magicshifter/MS3000] .. and don't forget to read all the README.md's!
