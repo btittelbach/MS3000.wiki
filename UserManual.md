@@ -22,6 +22,9 @@ After about 1 second of keeping the center button pressed, the brightness menu w
 
 To turn the MagicShifter Off: enter the brightness menu by keeping the center button pressed, as described. Then hold the MagicShifter3000 so that the USB connector points to the floor (the "A" button is "Up", thus "on Top"). 
 
+
+![MagicShifter3000 turning off](https://github.com/magicshifter/MS3000-Assets/blob/master/images/tech_top_plain_off.png)
+
 The MagicShifter3000 should blink white and the LED's will first turn off.  When you then release the center button, the charge status of the battery is displayed as a last reminder before the MagicShifter3000 turns itself off.
 
 Summary: center button controls brightness, and setting the brightness to 'Zero' is how you turn off the MagicShifter3000.
