@@ -1,4 +1,4 @@
-![MagicShifter3000 Rendering](https://github.com/magicshifter/MS3000-Assets/blob/master/images/magicshifter_render.png)
+![MagicShifter3000 Rendering](https://github.com/magicshifter/MS3000-Assets/blob/master/images/render_2.png)
 
 ## Buttons
 The buttons are located on the long "right" side of the MagicShifter3000. Their names are:
@@ -13,7 +13,7 @@ The B button is the one which is closest to the USB connector.  If you hold the 
 
 ## How To Turn the MagicShifter3000 On and Off
 To turn the MagicShifter3000 on, simply press the center button.  To turn the MagicShifter3000 Off, select the lowest brightness level:
-
+![Technical Top-Down View of the MagicShifter3000, showing button how to turn on.](https://github.com/magicshifter/MS3000-Assets/blob/master/images/tech_top_plain_on.png)
 ## How To Control the Brightness Level
 
 To change the brightness: press the center button, and keep it pressed.  (This works in any mode.)
@@ -27,6 +27,9 @@ The MagicShifter3000 should blink white and the LED's will first turn off.  When
 Summary: center button controls brightness, and setting the brightness to 'Zero' is how you turn off the MagicShifter3000.
 
 ## Menu
+
+![Technical Top-Down View of the MagicShifter3000, showing how to enter menu.](https://github.com/magicshifter/MS3000-Assets/blob/master/images/tech_top_plain_menu.png)
+
 To enter the menu hold the A and B buttons at the same time, and then release them. All LEDs will blink white and the menu appears: a solitary, colored LED. Each mode has its own LED position, and an individual LED color to represent the menu item.  (When the menu is activated, by waving the MagicShifter from side to side you can read the name of the mode.)  Scroll through the modes with the A and B buttons.  Select a mode by pressing the center button.
 
 When the MagicShifter3000 is in a Mode, buttons A and B perform various functions, and the Center button can be used by modes for Selection - but holding the Center button down will always activate the Brightness menu, and can be used to turn the MagicShifter3000 off, no matter which Mode is active.
@@ -34,6 +37,7 @@ When the MagicShifter3000 is in a Mode, buttons A and B perform various function
 ## Modes
 ### Magic Mode (LED 1, red)
 This is a very fun mode!  In this mode, you draw images in the air by shaking the MagicShifter3000 back and forth. Scroll through the images with the A and B button.  (Don't forget: you can create your own images for this mode with the MagicShifter3000 Web Interface.)
+![See the magic of POV!](https://github.com/magicshifter/MS3000-Assets/blob/master/images/wave.png)
 ### Light Mode (LED 2, green)
 Use your MagicShifter3000 to create light and colorful shadows! Cycle through the submodes with A and B. Trigger some action in each submode by pressing the center button.  Each sub-mode has a different kind of lighting effect - maybe you'll find a favorite!  There are modes for bicycle-riding, searching for your keys, shadow puppet shows, and even night-time map-reading.
 ### Compass Mode (LED 3, yellow)
