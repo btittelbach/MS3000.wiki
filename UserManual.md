@@ -4,7 +4,7 @@
 The buttons are located on the long "right" side of the MagicShifter3000. Their names are:
 
 * A button ("Top" button)
-* Center/Power button ("Middle" button)
+* Center/Power button 
 * B button ("Bottom" button)
 
 The B button is the one which is closest to the USB connector.  If you hold the MagicShifter3000 so that the USB port is facing the ground, button B would be the "Bottom" button, and button A would be pointing at the sky, thus the "Top" button.
@@ -25,7 +25,7 @@ To turn the MagicShifter Off: enter the brightness menu by keeping the center bu
 
 ![MagicShifter3000 turning off](https://github.com/magicshifter/MS3000-Assets/blob/master/images/tech_top_plain_off.png)
 
-The MagicShifter3000 should blink white and the LED's will first turn off.  When you then release the center button, the charge status of the battery is displayed as a last reminder before the MagicShifter3000 turns itself off.
+The MagicShifter3000 should blink white.  When you then release the center button, the charge status of the battery is displayed as a last reminder before the MagicShifter3000 turns itself off.
 
 Summary: center button controls brightness, and setting the brightness to 'Zero' is how you turn off the MagicShifter3000.
 
@@ -33,7 +33,7 @@ Summary: center button controls brightness, and setting the brightness to 'Zero'
 
 ![Technical Top-Down View of the MagicShifter3000, showing how to enter menu.](https://github.com/magicshifter/MS3000-Assets/blob/master/images/tech_top_plain_menu.png)
 
-To enter the menu hold the A and B buttons at the same time, and then release them. All LEDs will blink white and the menu appears: a solitary, colored LED. Each mode has its own LED position, and an individual LED color to represent the menu item.  (When the menu is activated, by waving the MagicShifter from side to side you can read the name of the mode.)  Scroll through the modes with the A and B buttons.  Select a mode by pressing the center button.
+To enter the menu hold the A and B button and then release them at the same time. All LEDs will blink white and the menu appears: a solitary, colored LED. Each mode has its own LED position, and an individual LED color to represent the menu item.  (When the menu is activated, by waving the MagicShifter from side to side you can read the name of the mode.)  Scroll through the modes with the A and B buttons.  Select a mode by pressing the center button.
 
 When the MagicShifter3000 is in a Mode, buttons A and B perform various functions, and the Center button can be used by modes for Selection - but holding the Center button down will always activate the Brightness menu, and can be used to turn the MagicShifter3000 off, no matter which Mode is active.
 
