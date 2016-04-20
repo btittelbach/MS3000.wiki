@@ -1,4 +1,4 @@
-![MagicShifter3000 Rendering](https://github.com/magicshifter/MS3000-Assets/blob/master/images/splash.tif)
+![MagicShifter3000 Rendering](https://github.com/magicshifter/MS3000-Assets/blob/master/images/splash.png)
 
 ## Buttons
 The buttons are located on the long "right" side of the MagicShifter3000. Their names are:
