@@ -1,4 +1,4 @@
-![MagicShifter3000 Rendering](https://github.com/magicshifter/MS3000-Assets/blob/master/images/render_2.png)
+![MagicShifter3000 Rendering](https://github.com/magicshifter/MS3000-Assets/blob/master/images/splash.tif)
 
 ## Buttons
 The buttons are located on the long "right" side of the MagicShifter3000. Their names are:
@@ -31,7 +31,7 @@ Summary: center button controls brightness, and setting the brightness to 'Zero'
 
 ## Menu
 
-![Technical Top-Down View of the MagicShifter3000, showing how to enter menu.](https://github.com/magicshifter/MS3000-Assets/blob/master/images/tech_top_plain_menu.png)
+![Technical Top-Down View of the MagicShifter3000, showing how to enter menu.](https://github.com/magicshifter/MS3000-Assets/blob/master/images/set.png)
 
 To enter the menu hold the A and B button and then release them at the same time. All LEDs will blink white and the menu appears: a solitary, colored LED. Each mode has its own LED position, and an individual LED color to represent the menu item.  (When the menu is activated, by waving the MagicShifter from side to side you can read the name of the mode.)  Scroll through the modes with the A and B buttons.  Select a mode by pressing the center button.
 
