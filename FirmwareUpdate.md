@@ -7,7 +7,7 @@ To upload the firmware you need the esptool-ck that does all the communication w
 for your system. Extract the esptool (on windows it's called 'esptool.exe' and on linux and osx it's called 'esptool') and put it into a new folder called 'MS3000' in your home directory.
 
 ## Step 2 - Download the MagicShifter 3000 firmware
-Get the newest precompiled MagicShifter Firmware from our [MS3000 releases](https://github.com/magicshifter/MS3000/releases) and also put it into the 'MS3000' folder you created in Step 1.
+Get the newest precompiled MagicShifter Firmware from our [MS3000 releases](https://github.com/magicshifter/MS3000/releases/latest) and also put it into the 'MS3000' folder you created in Step 1.
 
 ## Step 3 - Reflash the MS3000
 The last step differs a bit depending on which operating system you use
