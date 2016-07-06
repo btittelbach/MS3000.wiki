@@ -14,13 +14,21 @@ The last step differs a bit depending on which operating system you use
 ### Linux & OSX
 Open a shell and go to the 'MS3000' directory where you put the esptool and the firmware. To update the firmware you have to know the device name of the USB serial port the MS3000 is connected to. On most Linux systems the serial port will be called /dev/ttyUSB0 but the name might be different if you allready have other USB to serial devices connected to your PC. Adapt the command below to your system by replacing SERIAL_PORT with the name of the serial port and FIRMWARE_FILE with the name of the firmware you just downloaded. 
 
+e.g.
+
     ./esptool -vv -cd ck -cb 115200 -cp SERIAL_PORT -cf FIRMWARE_FILE
 
 on most systems the following command should work:
 
-    ./esptool -vv -cd ck -cb 115200 -cp /dev/ttyUSB0 -cf MS3000_Firmware_v0.9.0.bin
+e.g.
 
-The command takes about 7 minutes to execute so please be patient.
+    ./esptool -vv -cd ck -cb 115200 -cp /dev/ttyUSB0 -cf MS3000_Firmware_v1.2.0.bin
+
+The command takes about 7 minutes to execute so please be patient.  Please note, if your laptop supports it, you can use 921600 as the baud-rate instead of the above example, which is 'safe' for most users, but slow.
+
+e.g.
+
+    ./esptool -vv -cd ck -cb 115200 -cp /dev/ttyUSB0 -cf MS3000_Firmware_v1.2.0.bin
 
 If your user does not have the necessary rights to access the serial port you will get an error saying that the port could not be opened. In this case you can prefix the whole command with the 'sudo' command to execute the command with more privileges. As an alternative you can find out how to give your user the needed rights on your operating system.
 
@@ -35,7 +43,9 @@ For example if the MS3000 is connected to COM0 the following command should work
 
     esptool.exe -vv -cd ck -cb 115200 -cp COM0 -cf MS3000_Firmware_v0.9.0.bin
 
-The command takes about 7 minutes to execute so please be patient.
+(n.b. you can use "-cb 921600" for higher-speeds..)
+
+The command takes about 7 minutes to execute so please be patient. (unless you used "-cb 921600", in which case it'll be about 8 times quicker..)
 
 # Troubleshooting
 ## formating works but uploading fails
