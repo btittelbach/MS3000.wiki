@@ -92,7 +92,7 @@ Note that you can adjust these settings according to your needs in the System Va
 
 ### Sensor-Package Errors on Startup
 
-It can sometimes occur that the MagicShifter3000 Sensor package will not have enough data to calibrate itself on startup - in this circumstance, which is not critical, but nevertheless important, the MagicShifter3000 LED's will blink a long-red Dash sequence, to alert you that the sensors are not calibrated.  Turn the MagicShifter3000 off and on again to reset the sensor package if the long-red Dash sequence occurs.  If this condition persists, contact us for further assistance.
+It can sometimes occur that the MagicShifter3000 Sensor package will not have enough data to calibrate itself on startup - in this circumstance, which is not critical, but nevertheless important, the MagicShifter3000 LED's will blink a long-red Dash sequence, to alert you that the sensors are not calibrated.  Turn the MagicShifter3000 off and on again to reset the sensor package if the long-red Dash sequence occurs.  If this condition persists, please contact us for further assistance.
 
 ### Contacting the MagicShifter3000 team
 
@@ -100,4 +100,4 @@ The best way to contact us if you have an issue: https://github.com/magicshifter
 
 ### Custom Firmware for the MagicShifter3000
 
-We have made possible and encourage the development of new firmwares for the MagicShifter3000.  If you're interested in the Firmware, start here:  (MS3000 Firmware Master project)[https://github.com/magicshifter/MS3000] .. and don't forget to read all the README.md's!
+We have made it possible and encourage the development of new firmwares for the MagicShifter3000.  If you're interested in the Firmware, start here:  (MS3000 Firmware Master project)[https://github.com/magicshifter/MS3000] .. and don't forget to read all the README.md's!
