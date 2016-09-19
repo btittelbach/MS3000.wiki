@@ -51,6 +51,7 @@ Here you will find a collection of details about your MagicShifter3000 - the sys
 Your MagicShifter3000 is a programmable light-show - put it in this Mode, and you can set whatever colors you wish by sending a base64 encoded string to the Web Interface/API. You could write a script and use it to display an animation or visualize some sound or sensor-data from your computer or smartphone. (See the URL's listed below. ```admin.html``` has some additional examples.)
 ### Beat Detector (LED 6, )
 Your MagicShifter3000 also has a handy Accelerometer sensor package onboard - in this Mode, you can scroll through a range of sensitivities and use your MagicShifter3000 to respond to vibrations.  Place it on a speaker at a party, or use it as a motion-sensor/intruder alert in your cubicle .. 
+Long-press up or down button for additional experimental visualisations.
  
 ### MagicShifter3000 WiFi Mode, and Accessing the Web Interface
 
