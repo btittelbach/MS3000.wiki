@@ -48,7 +48,7 @@ The MagicShifter3000 has a very handy compass/magnetometer.  In this mode, you c
 ### System Values (LED 4, blue)
 Here you will find a collection of details about your MagicShifter3000 - the system values.  Scroll through the values with A and B buttons, while shaking the MagicShifter3000 back and forth.  You can find your IP address, public name of the MagicShifter3000, and even set such things as power-on timeouts when your MagicShifter3000 is connected to power, or just running on its own battery.
 ### Remote LED (LED 5, )
-Your MagicShifter3000 is a programmable light-show - put it in this Mode, and you can set whatever colors you wish using the Remote Web Interface/API for the MagicShifter3000. (See the URL's listed below.)
+Your MagicShifter3000 is a programmable light-show - put it in this Mode, and you can set whatever colors you wish by sending a base64 encoded string to the Web Interface/API. You could write a script and use it to display an animation or visualize some sound or sensor-data from your computer or smartphone. (See the URL's listed below. ```admin.html``` has some additional examples.)
 ### Beat Detector (LED 6, )
 Your MagicShifter3000 also has a handy Accelerometer sensor package onboard - in this Mode, you can scroll through a range of sensitivities and use your MagicShifter3000 to respond to vibrations.  Place it on a speaker at a party, or use it as a motion-sensor/intruder alert in your cubicle .. 
  
@@ -82,6 +82,10 @@ The MagicShifter3000 exposes a fair bit of useful data to the outside world - we
 * [http://192.168.4.1/wifi/preferred - which WiFi the MagicShifter3000 will try to join on boot] (http://192.168.4.1/wifi/preferred)
 * [http://192.168.4.1/listwlans - List of WiFi networks that the MagicShifter3000 has discovered](http://192.168.4.1/listwlans)
 * [http://192.168.4.1/mode?m=1 - get and set the MagicShifter3000 mode remotely e.g. m=1 sets Mode 1](http://192.168.4.1/mode?m=1)
+* [http://192.168.127.158/leds?b=&lt;base64encodedstring&gt; - Set LEDs in remote mode with base64 encoded string.](http://192.168.127.158/leds?b=//8AAP93AAD/IgAA/wAAAP8AAAD/AAAA/wBmAP8A/wD/AGYA/wAAAP8AAAD/AAAA/wAAAP8AACL/AAB3/wAA/w==)
+  Above example will set 3 leads each for red, green and blue.
+  Format of 64 byte long base64 decoded string is 16 quadruple of bytes in the order Brightness,Blue,Green and Red. The last quadruple of bytes controls the LED next to micro USB port.
+  Another interpretation of the string to send would be: ```base64encode(reverse([r,g,b,v]*16))```
 
 ### Power-saving Settings
 
