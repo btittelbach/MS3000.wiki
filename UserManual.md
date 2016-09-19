@@ -88,6 +88,7 @@ The MagicShifter3000 exposes a fair bit of useful data to the outside world - we
   Format of 64 byte long base64 decoded string is 16 quadruple of bytes in the order Brightness,Blue,Green and Red. The last quadruple of bytes controls the LED next to micro USB port.
   Another interpretation of the string to send would be: ```base64encode(reverse([r,g,b,v]*16))```
 
+
 ### Power-saving Settings
 
 Your MagicShifter3000 has two independent time-on settings for powered (connected to USB) and battery (unconnected) modes.  You can access these settings in the System Values Mode (see above), "Pow-High" and "Pow-Low" pages.  Each different powered-mode can have its own time-on value - In battery operation, you may wish to only set the time-on period to 2 minutes, which means that if a button is not pushed in 2 minutes, the MagicShifter3000 will turn off.  If you have a cabled situation - the MagicShifter3000 is always on and always powered - then set the Pow-High period to "Infi" - Infinite, i.e. the MagicShifter3000 will not turn itself off, ever, for as long as it has power.
@@ -99,11 +100,28 @@ Note that you can adjust these settings according to your needs in the System Va
 
 It can sometimes occur that the MagicShifter3000 Sensor package will not have enough data to calibrate itself on startup - in this circumstance, which is not critical, but nevertheless important, the MagicShifter3000 LED's will blink a long-red Dash sequence, to alert you that the sensors are not calibrated. This only happens sometimes when you upload a new firmware. Turn the MagicShifter3000 off and on again to reset the sensor package if the long-red Dash sequence occurs.  If this condition persists, please contact us for further assistance.
 
+
+### Battery-level-Bar and voltage calibration
+
+Notice the green/red bar when you switch off your MagicShifter3000? This is your battery-charge indicator. Green is good while only few red LEDs mean you should think about charging.
+
+We don't want to switch our MagicShifter3000 off though, so you can also display the battery-charge-indicator-bar by changing to the Values-Mode (4th blue pixel) and long-pressing A/Top-button.
+
+To calibrate the indicator, so a full bar always means full battery, do the following:
+
+1. charge your MagicShifter3000 via USB until full
+2. keep it connected and charging via USB
+3. select Values-Mode
+4. select 8th (last) screen of Values-Mode by pressing the B/Bottom-button 7times or the A/Top-botton once. Text should read "CALIB"
+5. Long-press the B/Bottom-button. Calibration-indicator should switch from red to green.
+
+
 ### Contacting the MagicShifter3000 team
 
 The best way to contact us if you have an issue: https://github.com/magicshifter/MS3000/issues 
 
 If you honestly think that it's a problem with the hardware and not just a software issue then please don't hesitate to get in contact with us directly: support_ms3000@wizardsatwork.at
+
 
 ### Custom Firmware for the MagicShifter3000
 
